@@ -116,7 +116,8 @@ cd <repo-name>
 pip install -r requirements.txt
 jupyter notebook Churn_for_Company_A.ipynb
 ```
-
+## Live link (Demo)
+#### https://churnlytics-web.onrender.com/
 The data is not included (see [`data/`](data/README.md)). The notebook reads both files from `data/`.
 
 ## 📄 License
